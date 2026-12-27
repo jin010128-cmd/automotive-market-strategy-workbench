@@ -1,0 +1,11 @@
+[
+{"source_id":"S01","publisher":"联合电子校园招聘","date":null,"url":"https://campus.51job.com/uaes2027/about.html","topic":"企业业务","note":"联合电子业务包括发动机管理、变速箱控制、先进网联和电力驱动；公开招聘资料还列出电桥、车载充配电单元、逆变器、电机、高压直流转换器等产品。"},
+{"source_id":"S02","publisher":"Bosch Mobility","date":null,"url":"https://www.bosch-mobility.com/en/solutions/vehicle-computer/cockpit-and-adas-integration-platform/","topic":"产品页","note":"博世产品页介绍座舱与驾驶辅助跨域集成平台，可采用同一外壳中的不同SoC或单SoC方案；减少独立控制器是其主张。页面未给出本项目实际订单或报价。"},
+{"source_id":"S03","publisher":"Qualcomm","date":"2024-01-09","url":"https://www.qualcomm.com/news/releases/2024/01/qualcomm-and-bosch-showcase-new-central-vehicle-computer-for-dig","topic":"产品展示","note":"高通公告称博世与高通在CES展示采用Snapdragon Ride Flex SoC的座舱与ADAS融合计算平台。公告属于技术展示，不等于量产。"},
+{"source_id":"S04","publisher":"ECARX","date":"2025-04-09","url":"https://ir.ecarxgroup.com/news-releases/news-release-details/ecarx-achieves-significant-milestone-integration-intelligent","topic":"道路测试","note":"亿咖通公告称Antora 1000 SPB已完成道路测试，集成座舱、驾驶及泊车功能。公告未说明订单数量或实际交付。"},
+{"source_id":"S05","publisher":"德赛西威","date":"2025-12-08","url":"https://www.desaysv.com/newsDetails/538.html","topic":"项目订单","note":"德赛西威披露ICPS01E舱驾融合平台已获得多个国内外项目订单，计划进入量产阶段；未披露具体客户名称、订单数量及报价。"},
+{"source_id":"S06","publisher":"BorgWarner","date":"2025-07-31","url":"https://www.borgwarner.com/newsroom/press-releases/2025/07/31/borgwarner-wins-new-electric-motor-business-with-major-chinese-oem","topic":"客户合同","note":"博格华纳宣布获得中国某整车企业电机供货合同，平台设计适用于纯电及混合动力车型。客户名称与合同金额未披露。"},
+{"source_id":"S07","publisher":"BorgWarner","date":"2025-10-30","url":"https://www.borgwarner.com/newsroom/press-releases/2025/10/30/borgwarner-to-supply-leading-chinese-oem-with-7-in-1-integrated-drive-module","topic":"客户合同","note":"博格华纳宣布为中国某整车企业混动SUV提供七合一电驱模块，量产原计划于2026年启动；并未确认后续实际量产。"},
+{"source_id":"S08","publisher":"ZF","date":"2025-06-03","url":"https://press.zf.com/press/en/releases/release_87237.html","topic":"产品发布","note":"采埃孚推出SELECT模块化电驱平台，针对纯电乘用车，采用800V系统概念，公告列出100至300 kW应用范围；未提具体订单。"},
+{"source_id":"S09","publisher":"Bosch Mobility","date":null,"url":"https://www.bosch-mobility.com/en/solutions/power-electronics/eaxle/","topic":"产品页","note":"博世电桥产品页面描述将电机、电力电子和传动机构集成，并提供三合一及六合一方案；没有当前客户定点信息。"}
+]

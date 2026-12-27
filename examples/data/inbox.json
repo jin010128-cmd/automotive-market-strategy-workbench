@@ -1,0 +1,35 @@
+[
+  {
+    "id": "seed-desay",
+    "company": "德赛西威",
+    "title": "与 NVIDIA 合作推出智驾解决方案",
+    "url": "https://www.desaysv.com/newsDetails/561.html",
+    "date": "2026-04-23",
+    "found_at": "2026-12-26",
+    "origin": "公开网页检索预置（非程序实时采集）",
+    "state": "待筛选",
+    "detail": ""
+  },
+  {
+    "id": "seed-zf",
+    "company": "采埃孚",
+    "title": "AI Road Sense 底盘软件进入量产应用",
+    "url": "https://press.zf.com/press/en/releases/release_113408.html",
+    "date": "2026-12-10",
+    "found_at": "2026-12-26",
+    "origin": "公开网页检索预置（非程序实时采集）",
+    "state": "待筛选",
+    "detail": ""
+  },
+  {
+    "id": "seed-ecarx",
+    "company": "亿咖通",
+    "title": "收购 Flyme 软件业务",
+    "url": "https://ir.ecarxgroup.com/news-releases/news-release-details/ecarx-completes-acquisition-flyme-software-business-securing-end",
+    "date": null,
+    "found_at": "2026-12-26",
+    "origin": "公开网页检索预置（非程序实时采集）",
+    "state": "待筛选",
+    "detail": ""
+  }
+]

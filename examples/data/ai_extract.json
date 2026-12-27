@@ -1,0 +1,11 @@
+[
+{"source_id":"S01","company":"联合电子","product":"新能源电驱与先进网联","domain":"公司基线","stage":"产品范围","evidence":"电桥、车载充配电单元、逆变器、电机、高压直流转换器","customer":null,"volume":null,"price":null,"follow_up":"按产品线核实目标客户、平台和真实经营口径"},
+{"source_id":"S02","company":"博世","product":"Cockpit & ADAS integration platform","domain":"智能网联","stage":"产品范围","evidence":"同一外壳中的不同SoC或单SoC方案","customer":null,"volume":null,"price":null,"follow_up":"对比分立与融合方案的成本、安全隔离、热管理"},
+{"source_id":"S03","company":"博世","product":"Cockpit & ADAS integration platform","domain":"智能网联","stage":"技术展示","evidence":"在CES展示采用Snapdragon Ride Flex SoC","customer":null,"volume":null,"price":null,"follow_up":"跟踪后续定点和实际量产证据"},
+{"source_id":"S04","company":"亿咖通","product":"Antora 1000 SPB","domain":"智能网联","stage":"道路测试","evidence":"Antora 1000 SPB已完成道路测试","customer":null,"volume":null,"price":null,"follow_up":"追踪是否进入客户项目及交付阶段"},
+{"source_id":"S05","company":"德赛西威","product":"ICPS01E","domain":"智能网联","stage":"订单披露","evidence":"已获得多个国内外项目订单，计划进入量产阶段","customer":null,"volume":null,"price":null,"follow_up":"核查实际SOP与平台配置、客户、量产规模"},
+{"source_id":"S06","company":"博格华纳","product":"电机平台","domain":"电动化","stage":"订单披露","evidence":"获得中国某整车企业电机供货合同","customer":null,"volume":null,"price":null,"follow_up":"核查订单覆盖平台、供应份额与价格"},
+{"source_id":"S07","company":"博格华纳","product":"7-in-1 iDM","domain":"电动化","stage":"订单披露","evidence":"提供七合一电驱模块，量产原计划于2026年启动","customer":null,"volume":null,"price":null,"follow_up":"查证计划SOP是否实际执行；对比混动系统集成"},
+{"source_id":"S08","company":"采埃孚","product":"SELECT e-drive","domain":"电动化","stage":"技术展示","evidence":"推出SELECT模块化电驱平台","customer":null,"volume":null,"price":null,"follow_up":"比较模块化路线与客户定制需求"},
+{"source_id":"S09","company":"博世","product":"eAxle","domain":"电动化","stage":"产品范围","evidence":"将电机、电力电子和传动机构集成","customer":null,"volume":null,"price":null,"follow_up":"比较集成边界、性能与开发成本"}
+]
