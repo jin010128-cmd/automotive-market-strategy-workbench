@@ -11,11 +11,15 @@ A local-first research prototype for automotive suppliers: turning public announ
 
 ## 在线查看 / Live demo
 
-- [静态演示入口（HTML）](docs/index.html)：下载后双击打开，或将仓库的 GitHub Pages 设置为 main 分支的 /docs 文件夹。
-- 公开演示包含固定历史样本、竞争矩阵、商业情景模型及真实导出文件。无需安装 Python，无需 API Key。
-- 运行版支持真正的采集、提取、审核、重试和重新生成；静态演示不会发起模型请求，不能保存审核或运行后台 Python。
+-## 在线交互工作台 / Live Demo
 
-GitHub Pages 发布后，预期地址为 https://jin010128-cmd.github.io/automotive-market-strategy-workbench/ （需自行开启 Pages，尚未发布）。
+[![Live Demo](https://img.shields.io/badge/Live_Demo-在线交互工作台-087D80?style=for-the-badge&logo=github)](https://jin010128-cmd.github.io/automotive-market-strategy-workbench/)
+
+**[点击进入在线交互工作台](https://jin010128-cmd.github.io/automotive-market-strategy-workbench/)**
+
+无需安装软件或配置 API Key，即可体验竞争情报矩阵、商业机会测算、来源追踪及业务交付物下载。
+
+在线版为公开历史样本演示；完整的 AI 自动采集、模型调用、人工审核及报告重新生成需在本地运行。
 
 ## Business questions / 业务问题
 
