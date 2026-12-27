@@ -11,7 +11,7 @@ A local-first research prototype for automotive suppliers: turning public announ
 
 ## 在线查看 / Live demo
 
--## 在线交互工作台 / Live Demo
+
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-在线交互工作台-087D80?style=for-the-badge&logo=github)](https://jin010128-cmd.github.io/automotive-market-strategy-workbench/)
 
