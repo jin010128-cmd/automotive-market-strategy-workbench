@@ -1,4 +1,6 @@
 # Automotive Market Strategy & AI Intelligence Workbench
+
+> **项目导航 / Project lineage:** 本仓库为原综合工作台原型，聚焦流程整合与交付体验。更新后的专项案例：[竞争情报与证据管理](https://github.com/jin010128-cmd/automotive-competitive-intelligence)（公告、证据校验、用户验证）和[商业化与经营财务模型](https://github.com/jin010128-cmd/automotive-commercialization-business-case)（RFQ、项目组合、滚动预算）。原有三年现金代理 NPV 与新版五年情景模型口径不同，不可直接比较。仓库保留原型历史，不代表企业上线。
 # 汽车电子市场战略与 AI 竞争情报工作台
 
 **金婷 Jin Ting · 独立研究作品 / AI-assisted development**
@@ -120,7 +122,7 @@ examples/data/            Versioned public sample (no personal runtime logs)
 examples/                 Historic SOP and workbook templates
 docs/index.html           GitHub Pages-ready offline demonstration
 tests/                    Offline automated tests
-.github/workflows/ci.yml  Continuous integration configuration
+tests/                    Offline test entry (CI workflow not present in this repository snapshot)
 ```
 
 Runtime data/、deliverables/、results/、密钥和模型调用日志不纳入 Git。**勿将本地生成的 HTML 覆盖 docs/index.html 后直接公开**：本地 HTML 会包含最新来源、草稿和交付附件，应确认全部内容可公开后才另行发布。通过 Git 命令上传会自动遵守 .gitignore；网页拖拽上传时请只上传本发布包中的内容。
