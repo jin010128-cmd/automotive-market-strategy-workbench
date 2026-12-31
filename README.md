@@ -121,8 +121,7 @@ model/                    Assumptions and reference scenario calculations
 examples/data/            Versioned public sample (no personal runtime logs)
 examples/                 Historic SOP and workbook templates
 docs/index.html           GitHub Pages-ready offline demonstration
-tests/                    Offline automated tests
-tests/                    Offline test entry (CI workflow not present in this repository snapshot)
+tests/                    Offline automated tests (CI workflow not present in this repository snapshot)
 ```
 
 Runtime data/、deliverables/、results/、密钥和模型调用日志不纳入 Git。**勿将本地生成的 HTML 覆盖 docs/index.html 后直接公开**：本地 HTML 会包含最新来源、草稿和交付附件，应确认全部内容可公开后才另行发布。通过 Git 命令上传会自动遵守 .gitignore；网页拖拽上传时请只上传本发布包中的内容。
