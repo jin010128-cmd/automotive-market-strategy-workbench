@@ -1,0 +1,15 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+# Runtime-only workbench output; public historical samples remain in examples/ and docs/
+/data/
+/deliverables/
+/results/
+/logs/
